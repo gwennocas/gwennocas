@@ -16,6 +16,10 @@ I build practical software for desktop and Android, from real-time media apps an
 
 **[getYoink](https://github.com/gwennocas/getYoink)** — Save public video links as MP4 or MP3 on Android, with a local download queue and history.
 
+## A project I love
+
+**[inFAMOUS 2: native PC port](https://github.com/gwennocas/infamous2-port)** — I love contributing to this project because inFAMOUS 2 is my favorite game.
+
 ## Desktop tools
 
 - **[getSoundBoard](https://github.com/gwennocas/getSoundBoard)** — Play audio clips with global shortcuts and route them to a virtual microphone on Windows.
