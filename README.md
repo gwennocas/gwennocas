@@ -1,6 +1,6 @@
 <img src="assets/profile-banner.png" width="100%" alt="Pixel art of a retro computer with an amber waveform and a sleeping cat." />
 
-# Hi, I’m Gwen. 👋
+# Hi, I’m Gwen.
 
 I build practical software for desktop and Android, from real-time media apps and Windows utilities to open-source scientific tools.
 
@@ -13,7 +13,7 @@ I build practical software for desktop and Android, from real-time media apps an
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)](https://www.electronjs.org/)
 
-## 🚀 Featured projects
+## Featured projects
 
 **[openPharma](https://github.com/gwennocas/openPharma)** — Explore pharmacology from molecules to effects, with quantitative evidence and traceable sources. The Windows app starts with offline data.
 
@@ -23,11 +23,11 @@ I build practical software for desktop and Android, from real-time media apps an
 
 **[getYoink](https://github.com/gwennocas/getYoink)** — Save public video links as MP4 or MP3 on Android, with a local download queue and history.
 
-## 💛 A project I love
+## A project I love
 
 **[inFAMOUS 2: native PC port](https://github.com/gwennocas/infamous2-port)** — I love contributing to this project because inFAMOUS 2 is my favorite game.
 
-## 🧰 Desktop tools
+## Desktop tools
 
 - **[getSoundBoard](https://github.com/gwennocas/getSoundBoard)** — Play audio clips with global shortcuts and route them to a virtual microphone on Windows.
 - **[getClean](https://github.com/gwennocas/getClean)** — Automatically organize files in Downloads on Windows and Linux.
