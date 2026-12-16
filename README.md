@@ -1,72 +1,43 @@
-<div align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Pixel art de um computador retrô com uma forma de onda e um gato dormindo." />
-  <h1>Gwen Technologies</h1>
-  <p><strong>Desenvolvimento de software e soluções digitais personalizadas</strong></p>
-  <p>Salvador, Bahia · Brasil</p>
-  <p><a href="#serviços">Serviços</a> · <a href="#projetos">Projetos</a> · <a href="#english">English</a></p>
-</div>
+<img src="assets/profile-banner.png" width="100%" alt="Computador retrô em pixel art, com uma onda de áudio na tela e um gato dormindo ao lado.">
 
-## Olá, sou Gwen!
+# Gwen Technologies
 
-Sou desenvolvedora independente. Crio aplicações para desktop e Android, ferramentas de automação e soluções web para pequenos negócios.
+Sou Gwen, desenvolvedora independente em Salvador, Bahia. Faço software para Windows, Linux e Android. Gosto de resolver aquelas pequenas fricções do dia a dia, como ouvir o áudio do PC pelo celular ou pôr ordem na pasta Downloads.
 
-Meu trabalho é voltado à resolução de problemas reais, com interfaces claras, software documentado e atenção à experiência de quem utiliza cada projeto.
-
-## Serviços
-
-| Solução | O que posso desenvolver |
-| --- | --- |
-| **Sites profissionais** | Páginas responsivas para apresentar sua empresa, serviços, localização e canais de atendimento. |
-| **Cardápios e vitrines digitais** | Catálogos de produtos organizados por categoria, com fotos, preços e pedidos pelo WhatsApp. |
-| **Portfólios** | Apresentação de trabalhos, galerias e formulários de contato. |
-| **Ferramentas comerciais** | Calculadoras, solicitações de pré-orçamento e pequenos fluxos de automação. |
-
-**Disponível para projetos freelance.** Posso preparar uma demonstração personalizada antes da contratação. Escopo, prazo e preço são combinados para cada projeto.
+[Projetos](#projetos) · [Desenvolvimento sob encomenda](#desenvolvimento-sob-encomenda) · [English](#english)
 
 ## Projetos
 
-Projetos de desenvolvimento próprios e contribuições de código aberto. São exemplos do meu trabalho técnico, não uma lista de clientes comerciais.
+### Áudio e vídeo
 
-| Projeto | Descrição |
-| --- | --- |
-| [**getAudioBridge**](https://github.com/gwennocas/getAudioBridge) | Permite ouvir o áudio de um computador Windows em um dispositivo Android pela rede local. [Versões para download](https://github.com/gwennocas/getAudioBridge/releases). |
-| [**getScreenShare**](https://github.com/gwennocas/getScreenShare) | Compartilhamento de tela, janela e câmera em salas em tempo real, no Windows e Linux. [Versões para download](https://github.com/gwennocas/getScreenShare/releases). |
-| [**getClean**](https://github.com/gwennocas/getClean) | Organizador automático de arquivos da pasta Downloads, escrito em Rust, para Windows e Linux. [Versões para download](https://github.com/gwennocas/getClean/releases). |
-| [**openPharma**](https://github.com/gwennocas/openPharma) | Aplicação educacional e científica de código aberto para explorar dados farmacológicos com fontes rastreáveis. [Versão para Windows](https://github.com/gwennocas/openPharma/releases/tag/v0.1.0). |
-| [**swift-chess**](https://github.com/gwennocas/swift-chess) | Aplicação de xadrez nativa em Rust, com análise e suporte opcional ao Stockfish. |
+- **[getAudioBridge](https://github.com/gwennocas/getAudioBridge)** — Ouça o áudio do Windows nos fones conectados ao Android. O som passa pela rede Wi-Fi local. [Baixar para PC e Android](https://github.com/gwennocas/getAudioBridge/releases/latest)
+- **[getScreenShare](https://github.com/gwennocas/getScreenShare)** — Compartilhe uma janela, a tela inteira ou a câmera em uma sala em tempo real. Disponível para Windows e Linux. [Ver downloads](https://github.com/gwennocas/getScreenShare/releases/latest)
 
-### Outras ferramentas
+### Organização, pesquisa e jogos
 
-- [getSoundBoard](https://github.com/gwennocas/getSoundBoard) — reprodução de clipes de áudio com atalhos globais no Windows.
-- [getMemClean](https://github.com/gwennocas/getMemClean) — ferramenta de gerenciamento de memória no Windows.
-- [getYoink](https://github.com/gwennocas/getYoink) — aplicativo Android com fila local de downloads.
+- **[getClean](https://github.com/gwennocas/getClean)** — Organiza automaticamente os arquivos da pasta Downloads no Windows e Linux. Escrito em Rust. [Baixar o aplicativo](https://github.com/gwennocas/getClean/releases/latest)
+- **[openPharma](https://github.com/gwennocas/openPharma)** — Explore dados farmacológicos e consulte as fontes de cada informação em um aplicativo de pesquisa e educação. [Ver versão para Windows](https://github.com/gwennocas/openPharma/releases/latest)
+- **[swift-chess](https://github.com/gwennocas/swift-chess)** — Jogue xadrez a dois no mesmo computador ou analise posições com o Stockfish. Interface nativa em Rust.
 
-### Código aberto
+<details>
+<summary>Outros utilitários e um projeto que acompanho</summary>
 
-Também gosto de contribuir com projetos que envolvem engenharia de software e sistemas. Um dos meus interesses é o projeto de port nativo de [inFAMOUS 2](https://github.com/gwennocas/infamous2-port), meu jogo favorito.
+- [getSoundBoard](https://github.com/gwennocas/getSoundBoard) reproduz clipes de áudio com atalhos globais no Windows.
+- [getMemClean](https://github.com/gwennocas/getMemClean) permite executar ou agendar a limpeza de memória no Windows.
+- [getYoink](https://github.com/gwennocas/getYoink) organiza downloads em uma fila local no Android.
 
-## Tecnologias
+Também acompanho o trabalho de levar [inFAMOUS 2 ao PC](https://github.com/gwennocas/infamous2-port). É meu jogo favorito.
 
-<p>
-  <a href="https://www.rust-lang.org/"><img alt="Rust" src="https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white"></a>
-  <a href="https://tauri.app/"><img alt="Tauri" src="https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black"></a>
-  <a href="https://kotlinlang.org/"><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"></a>
-  <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"></a>
-  <a href="https://developer.mozilla.org/docs/Web/HTML"><img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"></a>
-  <a href="https://developer.mozilla.org/docs/Web/CSS"><img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"></a>
-  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"></a>
-</p>
+</details>
 
-Também trabalho com Git, Linux, ferramentas de desenvolvimento e publicação de sites estáticos.
+## Desenvolvimento sob encomenda
 
----
+Desenvolvo sites e ferramentas para pequenos negócios. Um restaurante pode apresentar o cardápio e receber pedidos pelo WhatsApp. Uma empresa de serviços pode mostrar onde atende e coletar os detalhes de um pré-orçamento. Também crio portfólios, vitrines de produtos e automações para tarefas repetitivas.
+
+Atendo em português e inglês. Para conversar sobre um projeto, conte o que você faz, quem vai usar a solução e qual tarefa precisa ficar mais fácil. Posso preparar uma demonstração e combinar escopo, prazo e preço antes da contratação.
 
 ## English
 
-I'm Gwen, an independent software developer based in Salvador, Brazil.
+I'm Gwen, an independent developer based in Salvador, Brazil. I build desktop utilities, Android apps and websites for small businesses. If you'd like to try one of my projects, [getAudioBridge](https://github.com/gwennocas/getAudioBridge) sends Windows audio to an Android phone over local Wi-Fi, and [getClean](https://github.com/gwennocas/getClean) keeps your Downloads folder organized. I take on freelance projects in English and Portuguese.
 
-I build desktop and Android applications, automation tools, responsive websites, digital catalogs, and custom utilities for small businesses.
-
-I'm available for freelance projects in Portuguese and English. You can explore my open-source work and selected projects above.
-
-[Browse all public repositories](https://github.com/gwennocas?tab=repositories)
+[Todos os repositórios públicos · All public repositories](https://github.com/gwennocas?tab=repositories)
