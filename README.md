@@ -1,10 +1,10 @@
-<img src="assets/profile-banner.png" width="100%" alt="Computador retrô em pixel art, com uma onda de áudio na tela e um gato dormindo ao lado.">
-
 # Gwen Technologies
 
-Sou Gwen, desenvolvedora independente em Salvador, Bahia. Faço software para Windows, Linux e Android. Gosto de resolver aquelas pequenas fricções do dia a dia, como ouvir o áudio do PC pelo celular ou pôr ordem na pasta Downloads.
+Sou Gwen, desenvolvedora independente em Salvador, Bahia. Crio aplicativos para Windows, Linux e Android, além de sites e ferramentas para pequenos negócios.
 
 [Projetos](#projetos) · [Desenvolvimento sob encomenda](#desenvolvimento-sob-encomenda) · [English](#english)
+
+<img src="assets/profile-banner.png" width="100%" alt="Computador retrô em pixel art, com uma onda de áudio na tela e um gato dormindo ao lado.">
 
 ## Projetos
 
