@@ -2,7 +2,7 @@
 
 Sou Gwen, desenvolvedora independente em Salvador, Bahia. Crio aplicativos para Windows, Linux e Android, além de sites e ferramentas para pequenos negócios.
 
-[Projetos](#projetos) · [Desenvolvimento sob encomenda](#desenvolvimento-sob-encomenda) · [English](#english)
+[Portfólio](https://gwennocas.pages.dev) · [Projetos](#projetos) · [Desenvolvimento sob encomenda](#desenvolvimento-sob-encomenda) · [English](#english)
 
 <img src="assets/profile-banner.png" width="100%" alt="Computador retrô em pixel art, com uma onda de áudio na tela e um gato dormindo ao lado.">
 
